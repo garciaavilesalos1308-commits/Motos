@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motos Yamaha MX | Venta de Motocicletas</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #222;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #ff0000;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ff0000;
+    }
+
+    section {
+      padding: 3rem 2rem;
+    }
+
+    h2 {
+      color: #ff0000;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    /* --- Inicio --- */
+    #inicio {
+      background: url('https://cdn.pixabay.com/photo/2016/11/22/19/14/motorcycle-1850620_1280.jpg') no-repeat center center/cover;
+      color: #fff;
+      text-align: center;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    #inicio h2 {
+      color: #fff;
+      font-size: 2.8rem;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    #inicio p {
+      max-width: 700px;
+      margin: 1rem auto;
+      font-size: 1.2rem;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #ff0000;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #c10000;
+    }
+
+    /* --- Diseños y precios --- */
+    .motos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .moto {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .moto:hover {
+      transform: scale(1.05);
+    }
+
+    .moto img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .moto h3 {
+      color: #ff0000;
+      margin: 10px 0;
+    }
+
+    .precio {
+      font-weight: bold;
+      color: #111;
+      margin-bottom: 10px;
+    }
+
+    .descripcion {
+      font-size: 0.95rem;
+      color: #555;
+      padding: 0 10px 10px;
+    }
+
+    /* --- Sección de información --- */
+    .info {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      margin: 2rem auto;
+      padding: 1.5rem;
+      max-width: 800px;
+    }
+
+    .info h3 {
+      color: #ff0000;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yamaha Motos MX</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#disenos">Modelos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Inicio -->
+  <section id="inicio">
+    <h2>Bienvenido a Yamaha Motos MX</h2>
+    <p>Descubre la potencia, el estilo y la calidad de nuestras motocicletas. Encuentra tu modelo ideal entre nuestras mejores marcas y siente la libertad sobre dos ruedas.</p>
+    <a href="#disenos" class="btn">Ver modelos</a>
+  </section>
+
+  <!-- Diseños y precios -->
+  <section id="disenos">
+    <h2>Diseños y Precios</h2>
+    <div class="motos">
+
+      <a href="#r1" class="moto">
+        <img src="https://cdn.yamaha-motor.eu/product_assets/2024/YZF1000R1/2024-Yamaha-YZF1000R1-EU-Icon-Performance-Studio-001-03.jpg" alt="Yamaha YZF-R1">
+        <h3>Yamaha YZF-R1</h3>
+        <p class="precio">$459,999 MXN</p>
+        <p class="descripcion">Inspirada en MotoGP, la R1 ofrece potencia y precisión sin igual en pista y carretera.</p>
+      </a>
+
+      <a href="#hayabusa" class="moto">
+        <img src="https://moto.suzuki.es/wp-content/uploads/2022/06/Hayabusa-2022-azul-4-1024x683.jpg" alt="Suzuki Hayabusa">
+        <h3>Suzuki Hayabusa</h3>
+        <p class="precio">$399,999 MXN</p>
+        <p class="descripcion">Una leyenda de la velocidad. Potencia bruta con diseño aerodinámico impresionante.</p>
+      </a>
+
+      <a href="#h2r" class="moto">
+        <img src="https://content2.kawasaki.com/ContentStorage/KMB/Products/7124/f6dbab52-3301-45c2-9e9b-0a4f74d6519b.jpg" alt="Kawasaki Ninja H2R">
+        <h3>Kawasaki Ninja H2R</h3>
+        <p class="precio">$1,250,000 MXN</p>
+        <p class="descripcion">La moto más poderosa del mundo, con motor sobrealimentado y diseño extremo.</p>
+      </a>
+
+      <a href="#gsx" class="moto">
+        <img src="https://cdn2.yamaha-motor.eu/prod/product-assets/2024/GSXR1000/2024-GSX-R1000A-EU-Metallic-Matte-Black-No-2-Studio-001-03.jpg" alt="Suzuki GSX-R1000">
+        <h3>Suzuki GSX-R1000</h3>
+        <p class="precio">$379,999 MXN</p>
+        <p class="descripcion">Equilibrio perfecto entre potencia, peso y maniobrabilidad. Rendimiento deportivo total.</p>
+      </a>
+
+      <a href="#rsv4" class="moto">
+        <img src="https://www.aprilia.com/mediaObject/aprilia/shared/models/rsv4/2021/RSV4_gallery_1/original/RSV4_gallery_1.jpg" alt="Aprilia RSV4 RR">
+        <h3>Aprilia RSV4 RR</h3>
+        <p class="precio">$489,999 MXN</p>
+        <p class="descripcion">Desarrollada en los circuitos más exigentes. Potencia, control y diseño italiano de alto nivel.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Secciones de información -->
+  <section id="r1" class="info">
+    <h3>Yamaha YZF-R1</h3>
+    <p>Motor de 998 cc con 200 HP, transmisión de 6 velocidades, chasis Deltabox y tecnología derivada de MotoGP. Suspensión electrónica KYB y control de tracción avanzado. Ideal para los amantes de la velocidad pura.</p>
+  </section>
+
+  <section id="hayabusa" class="info">
+    <h3>Suzuki Hayabusa</h3>
+    <p>Motor de 1340 cc con 190 HP. Confort, aerodinámica superior y estabilidad en carretera. Sistema de control inteligente con modos de conducción y frenos Brembo Stylema.</p>
+  </section>
+
+  <section id="h2r" class="info">
+    <h3>Kawasaki Ninja H2R</h3>
+    <p>Motor supercargado de 998 cc, 310 HP, estructura de fibra de carbono y diseño aerodinámico extremo. Moto exclusiva para pista, con la máxima potencia y rendimiento jamás visto.</p>
+  </section>
+
+  <section id="gsx" class="info">
+    <h3>Suzuki GSX-R1000</h3>
+    <p>Motor de 999 cc, 202 HP. Suspensión Showa, frenos Brembo y control de tracción ajustable. Perfecta combinación de potencia, precisión y ligereza.</p>
+  </section>
+
+  <section id="rsv4" class="info">
+    <h3>Aprilia RSV4 RR</h3>
+    <p>Motor V4 de 1099 cc con 217 HP. Tecnología APRC, modos de conducción personalizables y chasis de aluminio. Una superbike de élite para los que exigen rendimiento de competición.</p>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="email" id="correo" placeholder="Tu correo electrónico" required>
+      <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Yamaha Motos MX - Pasión sobre dos ruedas
+  </footer>
+
+  <script>
+    function enviarFormulario(e){
+      e.preventDefault();
+      alert("Gracias por contactarnos. Te responderemos pronto.");
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
